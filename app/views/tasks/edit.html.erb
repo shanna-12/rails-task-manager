@@ -1,0 +1,12 @@
+<div class="container mt-3">
+  <h1>Edit the task</h1>
+  <%= form_with model: @task do |f| %>
+  <div class="row mb-3"  style="background-color: beige; padding: 10px; border-radius: 5px; font-size: 20px">
+    <%= f.label :title %>
+    <%= f.text_field :title %>
+    <%= f.label :details %>
+    <%= f.text_area :details %>
+  </div>
+    <%= f.submit "Update task", class: "btn btn-primary text-decoration-none"  %>
+  <% end %>
+</div>
